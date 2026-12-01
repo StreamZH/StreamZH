@@ -19,7 +19,7 @@ COPY src/ src/
 COPY --from=frontend /src/src/StreamZH.Host/wwwroot src/StreamZH.Host/wwwroot
 RUN dotnet publish src/StreamZH.Host -c Release -o /app -p:DebugType=none
 
-FROM mcr.microsoft.com/dotnet/aspnet:10.0
+FROM mcr.microsoft.com/dotnet/aspnet:11.0
 ARG VERSION=dev
 LABEL org.opencontainers.image.title="StreamZH" \
       org.opencontainers.image.description="One app for your whole media pipeline: library, indexers, downloads, requests." \
